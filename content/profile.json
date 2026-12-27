@@ -1,15 +1,15 @@
 {
   "wechatId": "",
+  "locationZh": "中国广州",
+  "roleZh": "人机交互\n设计与用户研究",
+  "institutionZh": "广东工业大学",
   "wechatQr": "",
   "name": "Jianxiong Fan",
-  "nameZh": "范坚雄",
   "location": "Guangzhou, China",
-  "locationZh": "中国广州",
   "role": "Human–Computer Interaction\nDesign & User Research",
-  "roleZh": "人机交互\n设计与用户研究",
   "institutionUrl": "",
   "institution": "Guangdong University\nof Technology",
-  "institutionZh": "广东工业大学",
+  "nameZh": "范坚雄",
   "links": [
     {
       "label": "Google Scholar",
@@ -32,6 +32,6 @@
       "visible": true
     }
   ],
-  "portrait": "/assets/portrait.jpg",
+  "portrait": "/assets/uploads/7dae343cdbea29f9f3fcd7d5b9a17bf7.jpg",
   "email": "jianxiongfan@outlook.com"
 }
